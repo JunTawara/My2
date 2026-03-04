@@ -1,0 +1,9 @@
+{
+  "short_name": "Cal.",
+  "name": "My Calendar",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0B0D13",
+  "theme_color": "#0B0D13",
+  "orientation": "portrait"
+}
